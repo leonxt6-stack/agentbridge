@@ -7,6 +7,8 @@ import WhatWeDo from '../components/WhatWeDo';
 import Services from '../components/Services';
 import WhoWeWorkWith from '../components/WhoWeWorkWith';
 import WhyAgentBridge from '../components/WhyAgentBridge';
+import FounderSection from '../components/FounderSection';
+import WorkExperience from '../components/WorkExperience';
 import CaseStudies from '../components/CaseStudies';
 import ContactSection from '../components/ContactSection';
 import Header from '../components/Header';
@@ -62,6 +64,14 @@ const Home = () => {
         
         <div className="gsap-section">
           <WhyAgentBridge />
+        </div>
+        
+        <div className="gsap-section">
+          <FounderSection />
+        </div>
+        
+        <div className="gsap-section">
+          <WorkExperience />
         </div>
         
         <div className="gsap-section">

@@ -25,7 +25,8 @@ const Header = () => {
   const navLinks = [
     { label: 'What We Do', id: 'what-we-do' },
     { label: 'Services', id: 'services' },
-    { label: 'Case Studies', id: 'case-studies' },
+    { label: 'Founder', id: 'founder' },
+    { label: 'Work', id: 'work-experience' },
     { label: 'Contact', id: 'contact' }
   ];
 
